@@ -3,7 +3,7 @@ A Todo List web app built with HTML, CSS, and JavaScript for creating, editing, 
 
 
 
-visit site: https://flowstasks.netlify.app/
+visit site: https://flowstasks.netlify.app
 
 
 Website Showcase: 
